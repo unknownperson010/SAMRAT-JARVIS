@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: samrat-jarvis-backend
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python backend/server.py
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 8000
